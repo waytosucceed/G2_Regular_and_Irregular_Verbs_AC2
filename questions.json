@@ -1,0 +1,197 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Where did Flip jump at the start of the story?",
+    "options": [
+      "onto a brown rock",
+      "onto a big green leaf",
+      "onto a tall tree"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Why did Flip tap his feet?",
+    "options": [
+      "he wanted to play in the sun",
+      "he was cold from the rain",
+      "he was angry at the fly"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Where did Flip stay when it started to rain?",
+    "options": [
+      "inside a log",
+      "under a mushroom",
+      "beneath the blue water"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "What did Flip see in the sky after the sun came out?",
+    "options": [
+      "a bright aeroplane",
+      "a dark cloud",
+      "a colourful rainbow"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "When did Flip lie down to sleep?",
+    "options": [
+      "when the sun came out",
+      "when the rain started",
+      "when the moon rose"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Choose the correct past tense of “walk”.",
+    "options": [
+      "walk",
+      "walked",
+      "walking"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Choose the correct past tense of “play”.",
+    "options": [
+      "played",
+      "play",
+      "playing"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Choose the correct past tense of “run”.",
+    "options": [
+      "runned",
+      "ran",
+      "run"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Choose the correct past tense of “sit”.",
+    "options": [
+      "sitted",
+      "sit",
+      "sat"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Choose the correct past tense of “help”.",
+    "options": [
+      "helping",
+      "helped",
+      "help"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which verb is a regular verb?",
+    "options": [
+      "ran",
+      "played",
+      "went"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Which verb is an irregular verb?",
+    "options": [
+      "walked",
+      "helped",
+      "sat"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Which verb follows the -ed rule?",
+    "options": [
+      "cooked",
+      "gave",
+      "went"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which verb is an irregular verb?",
+    "options": [
+      "washed",
+      "laughed",
+      "ran"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Which verb is irregular?",
+    "options": [
+      "climbed",
+      "talked",
+      "won"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q16",
+    "question": "“Cut” changes to “cutted” in past tense.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17",
+    "question": "“Climbed” is the past tense of “climb”.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18",
+    "question": "“Ran” is the past tense of “run”.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19",
+    "question": "“Goed” is the past tense of “go”.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "“Helped” is the past tense of “help”.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  }
+]
